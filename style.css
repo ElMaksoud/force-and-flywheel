@@ -1,0 +1,13 @@
+:root{--bg:#F3EFE6;--ink:#0E1A2B;--muted:#46546A;--line:#D3CCBC;--link:#4A3FB0;--bar:#FF7A45}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1A2B;--ink:#F3EFE6;--muted:#B4BDCB;--line:#2A3A52;--link:#A99BFF}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{padding-top:32px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+.brand{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:24px;color:var(--ink);text-decoration:none;margin-right:auto}
+h1,h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:42px;margin:40px 0 12px;padding-top:16px;border-top:5px solid var(--bar)}
+h2{font-size:25px;margin:32px 0 6px}
+p,ul{margin:0 0 14px}li{margin-bottom:6px}a{color:var(--link)}
+.date,footer{color:var(--muted);font-size:15px}
+footer{margin-top:40px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line)}
